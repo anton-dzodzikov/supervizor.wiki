@@ -18,4 +18,4 @@ The project should use following technologies:
    * Redis
    * Solr
 
-For testing Jest and JUnit should be used
+For testing Jest and JUnit should be used.
